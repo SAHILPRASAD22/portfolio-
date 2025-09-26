@@ -1,0 +1,57 @@
+:root{
+  --bg: #0f111a;
+  --card: #141623;
+  --accent: #00e0ff;
+  --muted: #bfc6cc;
+  --text: #e6eef3;
+  --glass: rgba(255,255,255,0.03);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter, Roboto, Arial, sans-serif;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+.container{max-width:1000px;margin:0 auto;padding:0 20px}
+.site-header{position:fixed;left:0;right:0;top:0;background:rgba(17,20,31,0.7);backdrop-filter:blur(6px);z-index:40}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{font-weight:700;color:var(--accent);font-size:1.1rem}
+.nav{display:flex;gap:12px;align-items:center}
+.nav a{color:var(--muted);text-decoration:none;padding:8px;border-radius:6px}
+.nav a:hover{color:var(--accent);background:var(--glass)}
+.menu-toggle{display:none;background:none;border:0;color:var(--muted);font-size:1.4rem;padding:6px}
+.theme-toggle{background:none;border:0;font-size:1.1rem;padding:6px;color:var(--muted);cursor:pointer}
+
+/* Hero */
+.hero{height:80vh;display:flex;align-items:center;justify-content:center;text-align:center;padding-top:40px}
+.hero h1{font-size:2.2rem;margin-bottom:6px}
+.typing{color:var(--accent);font-weight:600;min-height:28px}
+.cta{margin-top:18px;display:flex;gap:10px;justify-content:center}
+.btn{background:var(--accent);color:#071016;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600}
+.btn.outline{background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted)}
+
+/* Sections */
+.section{padding:80px 0}
+.section h2{text-align:center;color:var(--accent);margin-bottom:18px}
+
+/* Skills */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.skill{background:var(--card);padding:14px;border-radius:10px;text-align:center;color:var(--muted)}
+
+/* Projects */
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.project-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+.project-card h3{color:var(--accent);margin-bottom:8px}
+.links{margin-top:12px}
+.link{color:var(--muted);font-size:0.9rem;text-decoration:none;margin-right:8px}
+
+/* Contact */
+.contact-form{max-width:680px;margin:14px auto 8px;display:flex;flex-direction:column;gap:10px}
+.contact-form input,.contact-form textarea{padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--text)}
+.socials{text-align:center;margin-top:12px;color:var(--muted)}
+
+/* Footer */
+.site-footer{border-top:1px solid rgba(255,255,255,0.03);padding:18px 0;margin-top:20px;text-align:center;color:var(--muted)}
+
+/* Responsive */
+@media(max-width:800px){
+  .menu-toggle{display:block}
+  .nav{position:fixed;right:14px;top:62px;background:var(--card);padding:10px;border-radius:10px;flex-direction:column;display:none;min-width:180px}
+  .nav.show{display:flex}
+}
